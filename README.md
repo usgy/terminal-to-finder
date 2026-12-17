@@ -1,8 +1,9 @@
 # Terminal to Finder
 
 [![GitHub stars](https://img.shields.io/github/stars/usgy/terminal-to-finder?style=flat&logo=github&label=Stars&color=efb73d)](https://github.com/usgy/terminal-to-finder/stargazers)
-[![macOS tests](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml/badge.svg?branch=main)](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml)
+[![macOS release](https://img.shields.io/github/v/release/usgy/terminal-to-finder?label=macOS&color=2469c6)](https://github.com/usgy/terminal-to-finder/releases/latest)
 [![MIT License](https://img.shields.io/badge/license-MIT-197966)](LICENSE)
+
 **English** · [日本語](README.ja.md)
 
 **Select a path in macOS Terminal. Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>. Finder selects the file.**
@@ -67,8 +68,10 @@ Run `./Install.command --uninstall` from the same version. This removes matching
 
 ## Contribute
 
+[View macOS test runs](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml)
+
 Run `/usr/bin/python3 -B -m unittest discover -s tests -v` on macOS. If you find a path that fails, [open an issue](https://github.com/usgy/terminal-to-finder/issues/new) with a made-up example that preserves the spaces and line breaks. Include your macOS version, CLI and selection method. Please leave private paths, screenshots and clipboard contents out of reports.
 
-If this saved you a trip through the clipboard, **star the repository** so you can find it again.
+If this saved you from piecing a path back together, **star this repository** to find it again.
 
 [MIT](LICENSE) © usgy

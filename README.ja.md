@@ -1,8 +1,9 @@
 # Terminal to Finder
 
 [![GitHubのスター数](https://img.shields.io/github/stars/usgy/terminal-to-finder?style=flat&logo=github&label=Stars&color=efb73d)](https://github.com/usgy/terminal-to-finder/stargazers)
-[![macOSテスト](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml/badge.svg?branch=main)](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml)
+[![macOS release](https://img.shields.io/github/v/release/usgy/terminal-to-finder?label=macOS&color=2469c6)](https://github.com/usgy/terminal-to-finder/releases/latest)
 [![MIT License](https://img.shields.io/badge/license-MIT-197966)](LICENSE)
+
 [English](README.md) · **日本語**
 
 **Macのターミナルでパスをドラッグして <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>。Finderで目的のファイルが選択されます。**
@@ -60,6 +61,10 @@ cd terminal-to-finder
 ## 取り外しと更新
 
 導入時と同じ版のフォルダで `./Install.command --uninstall` を実行します。内容が一致する2つのサービスだけを取り外し、追加の検索先やmacOSのキー設定は残します。更新時は旧版を外してから新版を導入してください。独自に変更したものは先に `~/Library/Services` の外へ退避してください。
+
+## 開発とフィードバック
+
+[macOSのテスト実行状況](https://github.com/usgy/terminal-to-finder/actions/workflows/macos.yml)を確認できます。手元で実行する場合は `/usr/bin/python3 -B -m unittest discover -s tests -v` を使います。
 
 不具合の[報告](https://github.com/usgy/terminal-to-finder/issues/new)には、macOSの版、CLI名、選択方法、空白や改行の位置を再現した架空のパスをお使いください。実際のファイル名や画面、コピー内容の貼り付けは避けてください。
 
