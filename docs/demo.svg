@@ -1,0 +1,76 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1060" height="324" viewBox="0 0 1060 324" role="img" aria-labelledby="title desc">
+  <title id="title">From a wrapped path to the selected file</title>
+  <desc id="desc">A selection in Terminal spans two lines. Option Command F highlights quarterly review.pdf in the reports folder.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#132044"/><stop offset=".52" stop-color="#123660"/><stop offset="1" stop-color="#0c656c"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#16dfc4" stop-opacity=".28"/><stop offset="1" stop-color="#16dfc4" stop-opacity="0"/></radialGradient>
+    <g id="lights"><circle cx="0" r="5" fill="#ff685e"/><circle cx="17" r="5" fill="#ffbf44"/><circle cx="34" r="5" fill="#36c956"/></g>
+    <g id="doc"><path d="M0 0H11L16 5V21H0Z" fill="#fff" stroke="#9daec0"/><path d="M11 0V5H16M3 10H13M3 14H11" fill="none" stroke="#91a9c2"/></g>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+      .term {font-family: Menlo, Consolas, 'Liberation Mono', monospace; font-size: 20px; fill:#f7fbff}
+      .label {font-size:15px; font-weight:600; letter-spacing:.2px}
+      .row {font-size:18px; fill:#394963}
+      .key {font-family: 'Apple Symbols', 'Segoe UI Symbol', sans-serif; font-size:25px; fill:#fff; font-weight:500}
+      @media (prefers-reduced-motion: no-preference) {
+        .selection {animation: select 6s infinite}
+        .keys {animation: press 6s infinite}
+        .picked {animation: reveal 6s infinite}
+      }
+      @keyframes select {0%,9%,99%,100% {opacity:0} 21%,93% {opacity:1}}
+      @keyframes press {0%,29%,42%,100% {transform:translateY(0px)} 33%,38% {transform:translateY(5px)}}
+      @keyframes reveal {0%,40%,99%,100% {opacity:0} 47%,93% {opacity:1}}
+    </style>
+  </defs>
+  <rect width="1060" height="324" rx="20" fill="url(#sky)"/>
+  <ellipse cx="680" cy="182" rx="378" ry="142" fill="url(#glow)"/>
+  <g transform="translate(36 46)">
+    <rect y="9" width="397" height="232" rx="14" fill="#09192f" opacity=".4"/>
+    <rect width="397" height="232" rx="14" fill="#101827" stroke="#445470"/>
+    <path d="M1 43H396" stroke="#304059"/>
+    <use xlink:href="#lights" x="22" y="22"/>
+    <text x="199" y="28" fill="#dae4f2" class="label" text-anchor="middle">Terminal</text>
+    <g class="selection" fill="#265ac8">
+      <rect x="22" y="109" width="248" height="31" rx="3"/><rect x="22" y="140" width="127" height="31" rx="3"/>
+    </g>
+    <text class="term" x="26" y="88" style="fill:#65e0bf">✓ Saved report</text>
+    <text class="term" x="26" y="131">reports/quarterly re</text>
+    <text class="term" x="26" y="162" xml:space="preserve">  view.pdf</text>
+    <path d="M27 193L34 200 27 207" fill="none" stroke="#72859d" stroke-width="2.5"/>
+    <rect x="44" y="190" width="9" height="19" fill="#52647c"/>
+  </g>
+  <g transform="translate(456 137)">
+    <g class="keys">
+      <g fill="#133755" stroke="#89c4d4" stroke-width="1.4">
+        <rect width="43" height="46" rx="9"/><rect x="51" width="43" height="46" rx="9"/><rect x="102" width="43" height="46" rx="9"/>
+      </g>
+      <path d="M9 16H17L25 31H34 M24 16H34" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round"/>
+      <path d="M67 18H78V29H67ZM67 18V14a4 4 0 1 0-4 4ZM78 18V14a4 4 0 1 1 4 4ZM67 29V33a4 4 0 1 1-4-4ZM78 29V33a4 4 0 1 0 4-4Z" fill="none" stroke="white" stroke-width="2"/>
+      <text x="124" y="32" class="key" text-anchor="middle">F</text>
+    </g>
+    <path d="M53 75H92M85 68L92 75 85 82" stroke="#8bf0df" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(625 46)">
+    <rect y="9" width="399" height="232" rx="14" fill="#09192f" opacity=".35"/>
+    <rect width="399" height="232" rx="14" fill="#f8fafd"/>
+    <path d="M0 44H399" stroke="#d8dfea"/>
+    <use xlink:href="#lights" x="22" y="22"/>
+    <path d="M155 15H163L166 18H175V30H155Z" fill="#43abf1"/>
+    <text x="183" y="28" class="label" fill="#293546">reports</text>
+    <rect x="12" y="63" width="375" height="38" rx="7" fill="#edf1f7"/>
+    <rect x="12" y="149" width="375" height="38" rx="7" fill="#edf1f7"/>
+    <g class="row">
+      <use xlink:href="#doc" x="28" y="71"/><text x="59" y="88">notes.md</text>
+      <use xlink:href="#doc" x="28" y="114"/><text x="59" y="131">quarterly review.pdf</text>
+      <use xlink:href="#doc" x="28" y="157"/><text x="59" y="174">summary.csv</text>
+    </g>
+    <g class="picked">
+      <rect x="12" y="106" width="375" height="38" rx="7" fill="#1463d9"/>
+      <use xlink:href="#doc" x="28" y="114"/>
+      <text x="59" y="131" class="row" style="fill:#fff">quarterly review.pdf</text>
+    </g>
+    <text x="200" y="217" text-anchor="middle" font-size="13" fill="#61718a">3 items</text>
+  </g>
+</svg>
